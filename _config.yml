@@ -1,0 +1,14 @@
+title: Peptixa Labs Research Notes
+description: Plain-English summaries of peptide research from Peptixa Labs. For laboratory research use only.
+url: "https://peptixalabs.github.io"
+baseurl: ""
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+minima:
+  social_links:
+    - { platform: github, user_url: "https://github.com/peptixalabs" }
+header_pages:
+  - about.md
